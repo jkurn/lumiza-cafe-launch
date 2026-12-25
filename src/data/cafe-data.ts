@@ -118,7 +118,7 @@ export const menuCategories: MenuCategory[] = [
     items: [
       { name: "Beef Bolognaise", description: "Choose spaghetti, fettuccini or penne", price: "$16.90", tag: "popular" },
       { name: "Boscaiola", description: "Choose spaghetti, fettuccini or penne", price: "$16.90", tag: "popular" },
-      { name: "Chilli Chicken", description: "Choose spaghetti, fettuccini or penne", price: "$15.90" },
+      { name: "Chilli Chicken", description: "Choose spaghetti, fettuccini or penne", price: "$16.90" },
       { name: "Amatriciana", description: "Choose spaghetti, fettuccini or penne", price: "$16.90", tag: "popular" },
       { name: "Mushroom Sauce", description: "Choose spaghetti, fettuccini or penne", price: "$16.90", tag: "veggie" },
       { name: "Vegetarian Sauce", description: "Choose spaghetti, fettuccini or penne", price: "$16.90", tag: "veggie" },
